@@ -48,3 +48,6 @@ Excluded/
 .git/
 .gitignore
 CrossDevice/
+tmp/
+.tmp/
+OLD-User-Denis/

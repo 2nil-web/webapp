@@ -10,3 +10,6 @@ NoBackup/
 VirtualBox VMs
 Excluded/
 CrossDevice/
+tmp/
+.tmp/
+OLD-User-Denis/
