@@ -1,5 +1,3 @@
 Type;ToDo;Source host;Source directory;Destination [user@];[host:];directory
-usr;yes;PC-DENIS;C:\Users\dplal;root;192.168.1.33;/2TO/Backups/PC-Denis/C/Users
-fam;yes;PC-DENIS;C:\Users\Public\Famille;root;192.168.1.33;/2TO/Backups/PC-Denis/C/Users/Public
-usr;yes;PC-DENIS;C:\Users\dplal;root;192.168.1.33;/3TO/Backups/PC-Denis/C/Users
-fam;yes;PC-DENIS;C:\Users\Public\Famille;root;192.168.1.33;/3TO/Backups/PC-Denis/C/Users/Public
+usr;yes;PC-DENIS;C:\Users\dplal;root;192.168.1.33;/raid5/Backups/PC-Denis/C/Users
+fam;yes;PC-DENIS;C:\Users\Public\Famille;root;192.168.1.33;/raid5/Backups/PC-Denis/C/Users/Public
